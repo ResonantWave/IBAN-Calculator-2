@@ -19,3 +19,8 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+# Room instantiates WorkManager's generated database via reflection at startup.
+# Its legacy consumer rule keeps the class name but R8 can remove the constructor.
+-keep class androidx.work.impl.WorkDatabase_Impl {
+    public <init>();
+}

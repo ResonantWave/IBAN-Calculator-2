@@ -1,0 +1,6 @@
+<resources>
+    <string name="ads_app" translatable="false">ca-app-pub-7121430753816201~4104358377</string>
+    <string name="banner" translatable="false">ca-app-pub-7121430753816201/9064815770</string>
+    <string name="interstitial" translatable="false">ca-app-pub-7121430753816201/2231887060</string>
+    <string name="native_guide" translatable="false">ca-app-pub-7121430753816201/9845465657</string>
+</resources>
